@@ -7,6 +7,27 @@
 // custom settings, run `zed: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
+    "cursor_animation": {
+        "enabled": true
+    },
+    "icon_theme": "Colored Zed Icons Theme Dark",
+    "lsp": {
+        "vtsls": {
+            "settings": {
+                "typescript": {
+                    "updateImportsOnFileMove": {
+                        "enabled": "always"
+                    }
+                },
+                "javascript": {
+                    "updateImportsOnFileMove": {
+                        "enabled": "always"
+                    }
+                }
+            },
+            "enable_lsp_tasks": true
+        }
+    },
     "project_panel": {
         "dock": "right",
     },
@@ -14,6 +35,7 @@
         "dock": "right",
     },
     "collaboration_panel": {
+        "button": false,
         "dock": "right",
     },
     "agent": {
@@ -22,16 +44,21 @@
         "model_parameters": [],
     },
     "git_panel": {
-        "dock": "right",
+        "dock": "left",
     },
     "buffer_font_features": {
         "calt": true,
+        "liga": false
     },
     "tab_size": 4,
     "buffer_font_family": "Fira Code",
     "ui_font_family": "Fira Code",
     "terminal": {
-        "font_family": "Fira Code",
+        "font_family": "JetBrainsMono Nerd Font",
+        "font_features": {
+            "calt": true,
+            "liga": false
+        }
     },
     "autosave": "on_focus_change",
     "session": {
@@ -46,7 +73,7 @@
     "colorize_brackets": true,
     "theme": {
         "mode": "dark",
-        "light": "Ayu Dark",
-        "dark": "Vercel Dark",
+        "light": "Mnemonic Light Innovation",
+        "dark": "Oscura",
     },
 }
