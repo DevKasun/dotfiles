@@ -7,10 +7,14 @@
 // custom settings, run `zed: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
+    "minimap": {
+        "show": "always"
+    },
+    "disable_ai": true,
     "cursor_animation": {
         "enabled": true
     },
-    "icon_theme": "Colored Zed Icons Theme Dark",
+    "icon_theme": "Monospace Icon Theme - Dark",
     "lsp": {
         "vtsls": {
             "settings": {
@@ -26,6 +30,16 @@
                 }
             },
             "enable_lsp_tasks": true
+        },
+        "json-language-server": {
+            "settings": {
+                "json": {
+                    "validate": {
+                        "enable": true,
+                        "schemaRequest": "ignore"
+                    }
+                }
+            }
         }
     },
     "project_panel": {
@@ -74,6 +88,6 @@
     "theme": {
         "mode": "dark",
         "light": "Mnemonic Light Innovation",
-        "dark": "Oscura",
+        "dark": "Catppuccin Mocha (Blur) [Light]",
     },
 }
